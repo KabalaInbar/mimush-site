@@ -6,6 +6,18 @@
   <title>מימוש — הזכויות שלך. בדרך ברורה.</title>
   <meta name="description" content="מימוש הוא שירות חינמי שמסייע לתושבי ישראל להבין אילו זכויות והטבות עשויות להגיע להם, ומה הצעד הבא.">
   <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mimushai.co.il/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="מימוש · Mimush">
+  <meta property="og:title" content="מימוש — הזכויות שלך. בדרך ברורה.">
+  <meta property="og:description" content="שירות חינמי שמסייע לתושבי ישראל להבין אילו זכויות והטבות עשויות להגיע להם, ומה הצעד הבא.">
+  <meta property="og:url" content="https://mimushai.co.il/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="מימוש — הזכויות שלך. בדרך ברורה.">
+  <meta name="twitter:description" content="שירות חינמי שמסייע לתושבי ישראל להבין אילו זכויות והטבות עשויות להגיע להם, ומה הצעד הבא.">
+  <meta name="theme-color" content="#0f3d3e">
   <style>
     :root {
       --ink: #1c1917;
@@ -47,6 +59,20 @@
     }
     p { margin: 0 0 1rem; }
     a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+    .skip-link {
+      position: absolute;
+      inset-inline-start: 1rem;
+      top: 0.75rem;
+      z-index: 10;
+      padding: 0.4rem 0.8rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      transform: translateY(-200%);
+    }
+    .skip-link:focus, .skip-link:focus-visible { transform: none; outline: 3px solid var(--ink); outline-offset: 3px; }
     .hero-lead { font-size: 1.15rem; color: var(--muted); }
     .en { direction: ltr; text-align: left; }
     .divider {
@@ -70,10 +96,11 @@
     footer h2 { font-size: 1rem; color: var(--muted); margin-top: 1.25rem; }
     .lang-switch { font-size: 0.9rem; margin: 0 0 1.5rem; }
     .lang-switch a { margin-inline-end: 0.75rem; text-decoration: none; border-bottom: 1px solid transparent; }
-    .lang-switch a:hover { border-bottom-color: var(--accent); }
+    .lang-switch a:hover, .lang-switch a:focus-visible { border-bottom-color: var(--accent); }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">דלג לתוכן · Skip to content</a>
   <header>
     <p class="brand">מימוש · Mimush</p>
     <nav class="lang-switch" aria-label="Language">
@@ -84,7 +111,7 @@
     <p class="hero-lead">שירות חינמי ונגיש שמסייע לתושבי ישראל להבין אילו זכויות והטבות עשויות להגיע להם, ומה הצעד הבא.</p>
   </header>
 
-  <main>
+  <main id="main">
     <h2>מה מימוש עושה</h2>
     <p>מימוש מוביל אתכם בשאלון פשוט בעברית, או מאפשר לכתוב במילים שלכם. על סמך זה מתקבלת תשובה בשפה ברורה: מה עשוי להיות רלוונטי, מה לא, ומה כדאי לעשות הלאה. התחומים כוללים נכות, מחלה קשה, סיעוד, ניידות, ילד נכה, הבטחת הכנסה, אבטלה, זיקנה, פגיעה בעבודה או בפעולת איבה, והנחות בארנונה.</p>
 
